@@ -1,0 +1,21 @@
+# raw and derived data (the raw data are not redistributed)
+data/raw/
+data/derived/
+
+# person-level outputs; never published
+results/local/
+
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# editors and system files
+.DS_Store
+.idea/
+.vscode/

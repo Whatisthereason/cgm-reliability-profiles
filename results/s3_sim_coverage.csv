@@ -1,0 +1,3 @@
+setting,data_sets,bootstrap_resamples,coverage_F_interval,coverage_percentile_bootstrap
+"normal daily values, 12 people x 30 days, true ICC 0.343",2000,0,0.949,
+"skewed daily values, 12 people x 30 days, true ICC 0.6",300,500,0.7733333333333333,0.6766666666666666

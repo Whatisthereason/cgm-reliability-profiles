@@ -1,0 +1,7 @@
+dataset,group,min_D_half_width_5
+cgmacros,all,
+cgmacros,normal,2.0
+cgmacros,prediabetes,
+cgmacros,type2,
+ohio,all,
+ohio,type1,

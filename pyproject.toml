@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cgm-reliability-profiles"
+dynamic = ["version"]
+description = "Reliability of short continuous glucose monitoring records for estimating glucose profiles"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pandas", "scipy", "statsmodels", "matplotlib"]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.setuptools.dynamic]
+version = {attr = "cgm_reliability.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cgm_reliability = ["data_manifest.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.uv]
+# The versions that produced the results; uv.lock records them together with all their dependencies.
+constraint-dependencies = [
+    "numpy==2.4.6",
+    "pandas==2.3.3",
+    "scipy==1.17.1",
+    "matplotlib==3.11.2",
+    "statsmodels==0.15.0",
+]

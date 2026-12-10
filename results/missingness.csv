@@ -1,0 +1,3 @@
+set,people,blocks_with_data,valid,invalid,invalid_share,invalid_last_block,median_coverage_invalid,share_below_0_5,valid_days_with_a_zero_time_share,share_of_valid_days_with_a_zero_time_share
+"CGMacros (42 people, Dexcom)",42,422,409,13,0.030805687203791468,10,0.5326388888888889,0.46153846153846156,406,0.9926650366748166
+OhioT1DM (12 people),12,650,454,196,0.30153846153846153,11,0.7413194444444444,0.1683673469387755,397,0.8744493392070485
